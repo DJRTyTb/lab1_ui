@@ -1,0 +1,116 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f5f7fa;
+}
+
+.title-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222;
+}
+
+/* LIGHT TABLE */
+
+.table-view {
+    -fx-background-color: white;
+}
+
+.table-row-cell:even {
+    -fx-background-color: white;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f3f6fa;
+}
+
+.table-cell {
+    -fx-text-fill: #222;
+}
+
+.table-view .column-header {
+    -fx-background-color: #e9edf2;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #222;
+}
+
+/* ToolBar */
+.tool-bar {
+    -fx-background-color: #e9edf2;
+}
+
+/* Кнопки в тулбаре */
+.tool-bar .button {
+    -fx-background-color: #4a90e2;
+    -fx-text-fill: white;
+}
+
+/* Просроченные (светлая тема) */
+.highlight-overdue {
+    -fx-background-color: #ff4d4d;
+    -fx-text-fill: white;
+}
+
+/* Placeholder */
+.table-view .placeholder .label {
+    -fx-text-fill: #555;
+}
+
+/* DARK THEME */
+
+.dark {
+    -fx-background-color: #2b2b2b;
+}
+
+.dark .title-label {
+    -fx-text-fill: #f0f0f0;
+}
+
+.dark .table-view {
+    -fx-background-color: #3c3f41;
+}
+
+.dark .table-row-cell:even {
+    -fx-background-color: #3c3f41;
+}
+
+.dark .table-row-cell:odd {
+    -fx-background-color: #44474a;
+}
+
+.dark .table-cell {
+    -fx-text-fill: #eeeeee;
+}
+
+.dark .column-header-background,
+.dark .table-view .column-header {
+    -fx-background-color: #444;
+}
+
+.dark .column-header .label {
+    -fx-text-fill: white;
+}
+
+.dark .table-view .placeholder .label {
+    -fx-text-fill: #cccccc;
+}
+
+.dark .tool-bar {
+    -fx-background-color: #3c3f41;
+}
+
+.dark .tool-bar .button {
+    -fx-background-color: #5a8dee;
+    -fx-text-fill: white;
+}
+
+.dark .button {
+    -fx-background-color: #5a8dee;
+    -fx-text-fill: white;
+}
+
+.dark .highlight-overdue {
+    -fx-background-color: #ff5c5c;
+    -fx-text-fill: white;
+}

@@ -1,0 +1,38 @@
+# === IntelliJ IDEA ===
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# === Build directories ===
+/target/
+/build/
+/out/
+
+# === Logs ===
+*.log
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Java ===
+*.class
+*.jar
+*.war
+*.ear
+
+# === Maven ===
+dependency-reduced-pom.xml
+
+# === Gradle ===
+.gradle/
+
+# === JavaFX JLink/JPackage ===
+runtime/
+app/
+
+# === Misc ===
+*.zip
+*.tar
+*.gz
